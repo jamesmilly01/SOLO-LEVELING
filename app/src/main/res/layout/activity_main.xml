@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    tools:context=".onboarding.MainActivity">
+
+
+    <!-- Top decorative neon lines -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginTop="20dp"
+        android:background="#001F29"
+        android:alpha="0.6" />
+
+    <!-- Center content -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/titleSystem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="THE SYSTEM"
+            android:textColor="@color/neon_blue"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:fontFamily=""
+            android:letterSpacing="0.12"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Subtitle / hint -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Access Node — Authenticate"
+            android:textColor="@color/muted"
+            android:gravity="center"
+            android:layout_marginTop="6dp"/>
+
+        <Space android:layout_height="24dp" android:layout_width="match_parent"/>
+
+        <!-- Glass Panel: contains login/register -->
+        <LinearLayout
+            android:id="@+id/panel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/glass_panel"
+            android:padding="18dp">
+
+            <!-- top neon accent bar -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="3dp"
+                android:background="@color/neon_blue"
+                android:alpha="0.18"/>
+
+            <!-- login layout -->
+            <LinearLayout
+                android:id="@+id/loginLayout"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LOGIN"
+                    android:textColor="@color/neon_blue"
+                    android:textSize="20sp"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/loginEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/input_bg"
+                    android:hint="Email"
+                    android:padding="12dp"
+                    android:textColor="@color/input_text"
+                    android:textColorHint="@color/muted" />
+
+
+                <EditText
+                    android:id="@+id/loginPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/input_bg"
+                    android:hint="Password"
+                    android:inputType="textPassword"
+                    android:padding="12dp"
+                    android:textColor="@color/input_text"
+                    android:textColorHint="@color/muted" />
+
+
+                <Button
+                    android:id="@+id/btnLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="CONNECT"
+                    android:textStyle="bold"
+                    android:layout_marginTop="14dp"
+                    android:backgroundTint="@color/neon_blue_dark"
+                    android:textColor="@android:color/white"/>
+
+                <TextView
+                    android:id="@+id/goToRegister"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Create New Account"
+                    android:textColor="@color/muted"
+                    android:layout_marginTop="10dp"/>
+            </LinearLayout>
+
+            <!-- register layout (hidden by default) -->
+            <LinearLayout
+                android:id="@+id/registerLayout"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:layout_marginTop="6dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="REGISTER"
+                    android:textColor="@color/neon_blue"
+                    android:textSize="20sp"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/regFirstName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/input_bg"
+                    android:hint="First Name"
+                    android:padding="12dp"
+                    android:textColor="@color/input_text"
+                    android:textColorHint="@color/muted"
+                    />
+
+                <EditText
+                    android:id="@+id/regLastName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/input_bg"
+                    android:hint="Last Name"
+                    android:padding="12dp"
+                    android:textColor="@color/input_text"
+                    android:textColorHint="@color/muted"
+                    />
+
+                <EditText
+                    android:id="@+id/regAge"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/input_bg"
+                    android:hint="Age"
+                    android:inputType="number"
+                    android:padding="12dp"
+                    android:textColor="@color/input_text"
+                    android:textColorHint="@color/muted"
+                    />
+
+                <EditText
+                    android:id="@+id/regEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/input_bg"
+                    android:hint="Email"
+                    android:inputType="textEmailAddress"
+                    android:padding="12dp"
+                    android:textColor="@color/input_text"
+                    android:textColorHint="@color/muted"
+                    />
+
+                <EditText
+                    android:id="@+id/regPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/input_bg"
+                    android:hint="Password"
+                    android:inputType="textPassword"
+                    android:padding="12dp"
+                    android:textColor="@color/input_text"
+                    android:textColorHint="@color/muted"
+                    />
+
+                <Button
+                    android:id="@+id/btnRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="CREATE ACCOUNT"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="@color/neon_blue"
+                    android:textColor="@android:color/white"/>
+
+                <TextView
+                    android:id="@+id/goToLogin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Already have an account? Login"
+                    android:textColor="@color/muted"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+            <!-- small footer -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="v1.0 — Evolution Engine"
+                android:textColor="@color/muted"
+                android:gravity="center"
+                android:layout_marginTop="12dp"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+        <Space android:layout_height="10dp" android:layout_width="match_parent"/>
+
+        <!-- Decorative bottom neon line -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_marginTop="8dp"
+            android:background="@color/neon_blue"
+            android:alpha="0.12"/>
+    </LinearLayout>
+</FrameLayout>

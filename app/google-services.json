@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "207880064958",
+    "project_id": "solo-leveling-system-957fa",
+    "storage_bucket": "solo-leveling-system-957fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207880064958:android:b30a8ad356d9b5675bf3ef",
+        "android_client_info": {
+          "package_name": "com.example.solo_leveling"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh7fWW9XpseUCue3rNfmS-HH6PgncFSwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

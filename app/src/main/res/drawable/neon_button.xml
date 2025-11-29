@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="#0A2A33"/>
+            <corners android:radius="10dp"/>
+        </shape>
+    </item>
+
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient android:angle="270" android:startColor="#00C7FF" android:endColor="#0077FF"/>
+                    <corners android:radius="10dp"/>
+                </shape>
+            </item>
+            <!-- subtle inner dark overlay to mimic glass -->
+            <item android:top="1dp" android:left="1dp" android:right="1dp" android:bottom="1dp">
+                <shape>
+                    <solid android:color="#88000000"/>
+                    <corners android:radius="9dp"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

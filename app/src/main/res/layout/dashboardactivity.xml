@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <!-- ===========================
+         SCROLLABLE DASHBOARD AREA
+         =========================== -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/dashboardContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:gravity="center_horizontal">
+
+            <!-- PLAYER SECTION -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/playerAvatar"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:src="@drawable/ic_launcher_foreground"
+                    android:background="@drawable/glass_panel"
+                    android:padding="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:scaleType="centerCrop"
+                    android:clipToOutline="true" />
+
+                <TextView
+                    android:id="@+id/playerLevel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="LEVEL 1"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="22sp"
+                    android:shadowColor="#7000FFFF"
+                    android:shadowRadius="10" />
+            </LinearLayout>
+
+            <!-- XP BAR -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/glass_panel"
+                android:padding="15dp"
+                android:clipToPadding="false">
+
+                <TextView
+                    android:id="@+id/xpFraction"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="380 / 500 XP"
+                    android:textSize="16sp"
+                    android:textColor="#00FFFF"
+                    android:textStyle="bold"
+                    android:layout_gravity="center" />
+
+                <ProgressBar
+                    android:id="@+id/xpProgress"
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp"
+                    android:progress="380"
+                    android:max="500"
+                    style="@android:style/Widget.ProgressBar.Horizontal"
+                    android:progressDrawable="@drawable/xp_progress_bar"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+            <!-- PLAYER STATS -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="25dp"
+                android:background="@drawable/glass_panel"
+                android:padding="15dp"
+                android:clipToPadding="false"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="PLAYER STATS"
+                    android:textColor="#00FFFF"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="10dp" />
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:rowCount="2"
+                    android:alignmentMode="alignMargins"
+                    android:useDefaultMargins="true">
+
+                    <TextView
+                        android:id="@+id/statStr"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="STR: 10"
+                        android:textColor="#ffffff"
+                        android:textSize="16sp"
+                        android:padding="5dp" />
+
+                    <TextView
+                        android:id="@+id/statInt"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="INT: 14"
+                        android:textColor="#ffffff"
+                        android:textSize="16sp"
+                        android:padding="5dp" />
+
+                    <TextView
+                        android:id="@+id/statAgi"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="AGI: 08"
+                        android:textColor="#ffffff"
+                        android:textSize="16sp"
+                        android:padding="5dp" />
+
+                    <TextView
+                        android:id="@+id/statSta"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="STA: 12"
+                        android:textColor="#ffffff"
+                        android:textSize="16sp"
+                        android:padding="5dp" />
+                </GridLayout>
+            </LinearLayout>
+
+            <!-- DYNAMIC QUESTS -->
+            <TextView
+                android:id="@+id/questsTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DAILY QUESTS"
+                android:textColor="#00FFFF"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:layout_marginTop="30dp" />
+
+            <LinearLayout
+                android:id="@+id/questsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="10dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Bottom Navigation Tabs -->
+    <!-- Bottom Navigation Tabs -->
+    <LinearLayout
+        android:id="@+id/bottomTabs"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="4"
+        android:background="#AA000000"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/tabDashboard"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Dashboard"
+            android:textSize="16sp"
+            android:textColor="@drawable/tab_text_selector"
+            android:background="@drawable/tab_bg_selector"/>
+
+        <TextView
+            android:id="@+id/tabDungeons"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Dungeons"
+            android:textSize="16sp"
+            android:textColor="@drawable/tab_text_selector"
+            android:background="@drawable/tab_bg_selector"/>
+
+        <TextView
+            android:id="@+id/tabStore"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Store"
+            android:textSize="16sp"
+            android:textColor="@drawable/tab_text_selector"
+            android:background="@drawable/tab_bg_selector"/>
+
+        <TextView
+            android:id="@+id/tabAccount"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Account"
+            android:textSize="16sp"
+            android:textColor="@drawable/tab_text_selector"
+            android:background="@drawable/tab_bg_selector"/>
+    </LinearLayout>
+
+
+
+</LinearLayout>
