@@ -1,23 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- MAIN VERTICAL GRADIENT -->
     <item>
         <shape android:shape="rectangle">
             <gradient
                 android:angle="270"
-                android:startColor="#021018"
-                android:centerColor="#061429"
-                android:endColor="#000000" />
+                android:startColor="@color/theme_bg_start"
+                android:centerColor="@color/theme_bg_center"
+                android:endColor="@color/theme_bg_end" />
         </shape>
     </item>
-    <!-- subtle radial glow top-center -->
+
+    <!-- SUBTLE RADIAL GLOW (TOP CENTER) -->
     <item android:top="-200dp">
         <shape>
-            <gradient android:type="radial"
-                android:gradientRadius="400"
+            <gradient
+                android:type="radial"
+                android:gradientRadius="400dp"
                 android:centerX="0.5"
                 android:centerY="0.15"
-                android:startColor="#002533"
-                android:endColor="#00000000"/>
+                android:startColor="@color/theme_bg_glow"
+                android:endColor="@android:color/transparent" />
         </shape>
     </item>
+
 </layer-list>

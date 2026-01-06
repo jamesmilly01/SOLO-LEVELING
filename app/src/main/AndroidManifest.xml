@@ -19,6 +19,9 @@
 <!--        <meta-data-->
 <!--            android:name="GEMINI_API_KEY"-->
 <!--            android:value="${GEMINI_API_KEY}" />-->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713"/>
 
         <activity android:name=".DashboardActivity" />
         <activity

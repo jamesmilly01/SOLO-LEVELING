@@ -10,4 +10,33 @@
     <color name="input_text">#C7F2FF</color>
     <color name="muted">#9CA3AF</color>
     <color name="danger">#DC2626</color>
+    <!-- DEFAULT -->
+    <color name="default_primary">#00C7FF</color>
+    <color name="default_bg">#000000</color>
+
+    <!-- KNIGHT -->
+    <color name="knight_primary">#B0BEC5</color>
+    <color name="knight_bg">#0D0D0D</color>
+
+    <!-- DRAGON -->
+    <color name="dragon_primary">#FF3D00</color>
+    <color name="dragon_bg">#140000</color>
+
+    <!-- ABSOLUTE ONE -->
+    <color name="absolute_primary">#9C27B0</color>
+    <color name="absolute_bg">#05000A</color>
+    <color name="theme_accent">#00C7FF</color>
+    <color name="theme_accent_dark">#0099AA</color>
+    <color name="theme_card_bg">#0A0F1F</color>
+
+    <!-- Background gradient -->
+    <color name="theme_bg_start">#021018</color>
+    <color name="theme_bg_center">#061429</color>
+    <color name="theme_bg_end">#000000</color>
+
+    <!-- Subtle glow -->
+    <color name="theme_bg_glow">#002533</color>
+
+
+
 </resources>

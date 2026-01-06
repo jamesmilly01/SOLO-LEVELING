@@ -1,0 +1,31 @@
+{
+  "activities": [
+    {
+      "id": "nofap_daily",
+      "name": "NoFap Day Challenge",
+      "type": "self_control",
+      "base_value": 1,
+      "base": 1,
+      "scaling": 0,
+      "description": "Avoid PMO for 24 hours to build discipline and dopamine stability."
+    },
+    {
+      "id": "meditation_basic",
+      "name": "Basic Meditation",
+      "type": "mindfulness",
+      "base_duration_sec": 120,
+      "base": 120,
+      "scaling": 0,
+      "description": "Sit quietly and observe your breathing."
+    },
+    {
+      "id": "breathing_box",
+      "name": "Box Breathing",
+      "type": "breathing",
+      "base_duration_sec": 60,
+      "base": 60,
+      "scaling": 0,
+      "description": "4s inhale, 4s hold, 4s exhale cycle."
+    }
+  ]
+}

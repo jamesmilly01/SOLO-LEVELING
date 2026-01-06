@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+    <!-- Quest System Global Configuration -->
+    <difficulty>easy</difficulty>
+    <daily_reset_time>04:00 AM JST</daily_reset_time>
+    <version>1.2.0</version>
+
+    <!-- Future use: server status -->
+    <server_status>Online</server_status>
+</settings>

@@ -1,0 +1,67 @@
+{
+  "activities": [
+    {
+      "id": "stretch_basic",
+      "name": "Basic Full-Body Stretch",
+      "type": "stretching",
+      "base_duration_sec": 60,
+      "base": 60,
+      "scaling": 0,
+      "description": "Full body stretch to improve flexibility and posture."
+    },
+    {
+      "id": "toe_touches",
+      "name": "Toe Touch Stretch",
+      "type": "stretching",
+      "base_reps": 10,
+      "base": 10,
+      "scaling": 0,
+      "description": "Improves spine flexibility and hamstring length."
+    },
+    {
+      "id": "cobra_pose",
+      "name": "Cobra Pose",
+      "type": "yoga",
+      "base_duration_sec": 30,
+      "base": 30,
+      "scaling": 0,
+      "description": "Strengthens spine and improves posture lengthening."
+    },
+    {
+      "id": "cat_cow",
+      "name": "Cat-Cow Pose",
+      "type": "yoga",
+      "base_reps": 15,
+      "base": 15,
+      "scaling": 0,
+      "description": "Increases spinal mobility and alignment."
+    },
+    {
+      "id": "hanging",
+      "name": "Bar Hanging",
+      "type": "hanging",
+      "base_duration_sec": 20,
+      "base": 20,
+      "scaling": 0,
+      "description": "Decompresses spine and improves posture."
+    },
+    {
+      "id": "skipping",
+      "name": "Skipping",
+      "type": "cardio",
+      "base_duration_sec": 40,
+      "base": 40,
+      "scaling": 0,
+      "description": "Strengthens lower body and boosts growth hormones."
+    },
+    {
+      "id": "superman_stretch",
+      "name": "Superman Stretch",
+      "type": "stretching",
+      "base_duration_sec": 20,
+      "base": 20,
+      "scaling": 0,
+      "description": "Strengthens lower back and improves posture."
+    }
+  ]
+}

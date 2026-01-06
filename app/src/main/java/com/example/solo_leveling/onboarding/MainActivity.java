@@ -14,8 +14,16 @@ import android.widget.Toast;
 
 import com.example.solo_leveling.DashboardActivity;
 import com.example.solo_leveling.R;
+import com.example.solo_leveling.ThemeManager;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
+import com.google.firebase.database.DatabaseReference;
+import com.google.firebase.database.FirebaseDatabase;
+import com.google.firebase.database.DataSnapshot;
+import com.google.firebase.database.DatabaseError;
+import com.google.firebase.database.ValueEventListener;
+import androidx.annotation.NonNull;
+
 
 public class MainActivity extends AppCompatActivity {
 
@@ -33,6 +41,7 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        ThemeManager.applySavedTheme(this);
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
@@ -90,6 +99,7 @@ public class MainActivity extends AppCompatActivity {
             auth.signInWithEmailAndPassword(email, pass)
                     .addOnCompleteListener(task -> {
                         if (task.isSuccessful()) {
+                            createUserIfNotExists();
                             Toast.makeText(MainActivity.this, "Logged in", Toast.LENGTH_SHORT).show();
 
                             Intent intent = new Intent(MainActivity.this, DashboardActivity.class);
@@ -100,6 +110,7 @@ public class MainActivity extends AppCompatActivity {
                         }
                     });
         });
+
 
         // REGISTER
         btnRegister.setOnClickListener(v -> {
@@ -117,7 +128,11 @@ public class MainActivity extends AppCompatActivity {
             auth.createUserWithEmailAndPassword(email, pass)
                     .addOnCompleteListener(task -> {
                         if (task.isSuccessful()) {
+                            createUserIfNotExists(); // 🔥 ADD THIS
                             Toast.makeText(MainActivity.this, "Account Created", Toast.LENGTH_SHORT).show();
+
+                            startActivity(new Intent(MainActivity.this, DashboardActivity.class));
+                            finish();
                         } else {
 
                             Exception e = task.getException();
@@ -132,4 +147,47 @@ public class MainActivity extends AppCompatActivity {
 
         });
     }
+    private void createUserIfNotExists() {
+
+        FirebaseUser user = FirebaseAuth.getInstance().getCurrentUser();
+        if (user == null) return;
+
+        String uid = user.getUid();
+
+        DatabaseReference userRef = FirebaseDatabase.getInstance()
+                .getReference("users")
+                .child(uid);
+
+        userRef.addListenerForSingleValueEvent(new ValueEventListener() {
+            @Override
+            public void onDataChange(@NonNull DataSnapshot snapshot) {
+
+                if (snapshot.exists()) return; // already created
+
+                userRef.child("name").setValue("PLAYER");
+                userRef.child("shards").setValue(0);
+                userRef.child("level").setValue(1);
+                userRef.child("xp").setValue(0);
+                userRef.child("streak").setValue(0);
+                userRef.child("activeTheme").setValue("default");
+
+                userRef.child("stats").child("str").setValue(10);
+                userRef.child("stats").child("agi").setValue(10);
+                userRef.child("stats").child("int").setValue(10);
+                userRef.child("stats").child("sta").setValue(10);
+
+                userRef.child("inventory").child("streakShield").setValue(0);
+                userRef.child("inventory").child("powerPotion").setValue(0);
+
+                userRef.child("cosmetics").child("knight").setValue(false);
+                userRef.child("cosmetics").child("antKing").setValue(false);
+                userRef.child("cosmetics").child("dragonMonarch").setValue(false);
+                userRef.child("cosmetics").child("absoluteOne").setValue(false);
+            }
+
+            @Override
+            public void onCancelled(@NonNull DatabaseError error) { }
+        });
+    }
+
 }

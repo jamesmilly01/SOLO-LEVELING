@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:id="@+id/storeRoot"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TOP BAR -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/tvPlayerName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="PLAYER"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/input_text"/>
+
+            <TextView
+                android:id="@+id/tvShards"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/ic_shard"
+                android:drawablePadding="6dp"
+                android:gravity="center_vertical"
+                android:text="120"
+                android:textColor="@color/neon_blue"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- SHARDS -->
+        <TextView
+            android:id="@+id/titleShards"
+            android:layout_marginTop="22dp"
+            android:text="SHARDS"
+            android:textColor="@color/neon_blue"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="2"
+            android:layout_marginTop="12dp">
+
+            <!-- 1️⃣ WATCH ADS -->
+            <LinearLayout
+                android:id="@+id/cardWatchAds"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:gravity="center"
+                android:background="@drawable/bg_glass_card_highlight">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:src="@drawable/ic_shard"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="WATCH ADS"
+                    android:textColor="@color/input_text"
+                    android:textStyle="bold"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+1 SHARD"
+                    android:textColor="@color/neon_blue"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+            <!-- 2️⃣ 50 SHARDS -->
+            <LinearLayout
+                android:id="@+id/card50Shards"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:gravity="center"
+                android:background="@drawable/bg_glass_card">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:src="@drawable/ic_shard"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="50 SHARDS"
+                    android:textColor="@color/input_text"
+                    android:textStyle="bold"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="₹90"
+                    android:textColor="@color/muted"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+            <!-- 3️⃣ 25 SHARDS -->
+            <LinearLayout
+                android:id="@+id/card25Shards"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:gravity="center"
+                android:background="@drawable/bg_glass_card">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:src="@drawable/ic_shard"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="25 SHARDS"
+                    android:textColor="@color/input_text"
+                    android:textStyle="bold"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="₹50"
+                    android:textColor="@color/muted"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+            <!-- 4️⃣ 500 SHARDS -->
+            <LinearLayout
+                android:id="@+id/card500Shards"
+                android:layout_width="0dp"
+                android:layout_height="140dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:gravity="center"
+                android:background="@drawable/bg_glass_card">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:src="@drawable/ic_shard"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="500 SHARDS"
+                    android:textColor="@color/input_text"
+                    android:textStyle="bold"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="₹800"
+                    android:textColor="@color/accent_yellow"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+        </GridLayout>
+
+
+        <!-- CONSUMABLES -->
+        <TextView
+            android:id="@+id/titleConsumables"
+            android:layout_marginTop="26dp"
+            android:text="CONSUMABLES"
+            android:textColor="@color/neon_blue"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout
+                android:id="@+id/cardStreakShield"
+                style="@style/StoreGlassCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/ic_streak_shield"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="STREAK SHIELD"
+                    style="@style/CardTitle"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(you take a day off) "
+                    style="@style/CardSub"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="50 SHARDS"
+                    style="@style/CardSub"/>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/cardPowerPotion"
+                style="@style/StoreGlassCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/ic_power_potion"
+                    android:layout_marginBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="POWER POTION"
+                    style="@style/CardTitle"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2X xp"
+                    style="@style/CardSub"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="30 SHARDS"
+                    style="@style/CardSub"/>
+            </LinearLayout>
+
+        </GridLayout>
+
+        <!-- COSMETICS -->
+        <!-- COSMETICS TITLE -->
+        <TextView
+            android:id="@+id/titleCosmetics"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="COSMETICS"
+            android:textColor="@color/neon_blue"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <!-- COSMETICS GRID -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:columnCount="2"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true">
+
+            <LinearLayout
+                android:id="@+id/cardAntKing"
+                style="@style/StoreGlassCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_marginBottom="8dp"
+                    android:src="@drawable/antking"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ANT KING"
+                    style="@style/CardTitle"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1000 SHARDS"
+                    style="@style/CardSub"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/cardKnight"
+                style="@style/StoreGlassCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_marginBottom="8dp"
+                    android:src="@drawable/knight"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="KNIGHT"
+                    style="@style/CardTitle"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="500 SHARDS"
+                    style="@style/CardSub"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/cardDragon"
+                style="@style/StoreGlassCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_marginBottom="8dp"
+                    android:src="@drawable/dragonmonarch"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DRAGON MONARCH"
+                    style="@style/CardTitle"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="2500 SHARDS"
+                    style="@style/CardSub"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/cardAbsolute"
+                style="@style/StoreGlassCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_marginBottom="8dp"
+                    android:src="@drawable/absoluteone"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ABSOLUTE ONE"
+                    style="@style/CardTitle"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="5000 SHARDS"
+                    style="@style/CardSub"/>
+            </LinearLayout>
+
+            
+        </GridLayout>
+
+
+    </LinearLayout>
+</ScrollView>
